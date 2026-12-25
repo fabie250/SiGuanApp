@@ -13,7 +13,9 @@
 
 ## 最新版本 v1.8.0.028（versionCode 282）
 
-[下载 Android 安装包](https://github.com/fabie250/SiGuanApp/releases/download/v1.8.0.028/app-arm64-v8a-release.apk) · Android 13+ · ARM64 · 5.18 MB
+[下载 Android 安装包](https://github.com/fabie250/SiGuanApp/releases/download/v1.8.0.028/app-arm64-v8a-release.apk) · Android 13+ · ARM64 · 5.30 MB
+
+**同版本重新发布** · 已安装早期 .028 的用户请手动覆盖安装一次。之后可在「设置 → 检查更新」查看并下载新版。
 
 本版修复异常称重记录和小窗重量显示，优化启动、切页及设备状态刷新。旧版用户可直接覆盖安装，详见[更新公告](更新公告.md)。
 
@@ -21,7 +23,7 @@
 
 | 版本 | 内容 |
 |---|---|
-| v1.8.0.028 | 称重异常提示、独立心跳刷新、分屏与性能优化 |
+| v1.8.0.028 | 应用内更新、称重异常提示、独立心跳刷新与分屏优化 |
 | v1.8.0.024 | 远程开机与 MAC 地址格式兼容 |
 | v1.8.0.022 | 主题色恢复默认残留修复 |
 | v1.8.0.021 | Slider 滑块圆圈修复（白滑块 + 浅灰轨道 + 澎湃蓝激活段） |
